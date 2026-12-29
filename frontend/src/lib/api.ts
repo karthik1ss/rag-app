@@ -1,4 +1,4 @@
-const BACKEND = process.env.NEXT_PUBLIC_BACKEND_URL || "http://127.0.0.1:8080";
+const BACKEND = process.env.NEXT_PUBLIC_BACKEND_URL || "/backend";
 
 export type User = { id: string; email: string; name: string };
 export type Project = { id: string; name: string; created_at: string };

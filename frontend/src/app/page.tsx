@@ -55,7 +55,7 @@ export default function Home() {
             <li>Google Search: {status.google_search ? "enabled" : "disabled until credentials are set"}</li>
           </ul>
         )}
-        {status?.dev_bypass && (
+        {(status?.dev_bypass ?? true) && (
           <button
             onClick={localLogin}
             disabled={busy}
