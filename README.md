@@ -49,6 +49,7 @@ Keyless web search works without those keys.
 CHAT_PROVIDER=openai
 CHAT_MODEL=gpt-4o-mini
 EMBED_PROVIDER=openai
+EMBED_MODEL=text-embedding-3-small
 OPENAI_API_KEY=...
 ```
 

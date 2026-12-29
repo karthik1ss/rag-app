@@ -96,7 +96,7 @@ async fn embed_openai(http: &reqwest::Client, config: &Config, texts: &[String])
         .post("https://api.openai.com/v1/embeddings")
         .bearer_auth(key)
         .json(&json!({
-            "model": "text-embedding-3-small",
+            "model": config.embed_model,
             "input": texts,
             "dimensions": 768
         }))
