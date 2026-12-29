@@ -47,6 +47,7 @@ Keyless web search works without those keys.
 
 ```bash
 CHAT_PROVIDER=openai
+CHAT_MODEL=gpt-4o-mini
 EMBED_PROVIDER=openai
 OPENAI_API_KEY=...
 ```
@@ -55,5 +56,6 @@ or
 
 ```bash
 CHAT_PROVIDER=anthropic
+CHAT_MODEL=claude-sonnet-5-5
 ANTHROPIC_API_KEY=...
 ```

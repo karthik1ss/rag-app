@@ -222,7 +222,7 @@ async fn chat_openai(
         })
         .collect();
     let mut payload = json!({
-        "model": "gpt-4.1-mini",
+        "model": config.chat_model,
         "messages": messages
     });
     if !openai_tools.is_empty() {
@@ -307,7 +307,7 @@ async fn chat_anthropic(
         })
         .collect();
     let mut payload = json!({
-        "model": "claude-sonnet-4-5",
+        "model": config.chat_model,
         "max_tokens": 2048,
         "system": system,
         "messages": converted
