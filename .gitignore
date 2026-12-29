@@ -1,0 +1,20 @@
+# env
+.env
+.env.local
+.env.*.local
+
+# rust
+/backend/target
+/backend/data
+
+# node
+/frontend/node_modules
+/frontend/.next
+/frontend/out
+
+# data
+/data
+*.log
+
+# os
+.DS_Store
