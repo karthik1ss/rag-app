@@ -6,6 +6,7 @@
 # rust
 /backend/target
 /backend/data
+/backend/.fastembed_cache
 
 # node
 /frontend/node_modules
